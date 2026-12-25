@@ -145,8 +145,6 @@ on boot
 
     setprop wifi.interface wlan0
 
-    setprop persist.bluetooth.a2dp_offload.disabled false
-
     # Add set  persist.internalAntenna.enable to false for J19SREDMI-348 by hanwenhao begin
     setprop persist.internalAntenna.enable false
     # Add set  persist.internalAntenna.enable to false for J19SREDMI-348 by hanwenhao end
